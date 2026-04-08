@@ -1,0 +1,317 @@
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f0f13;
+    color: #ffffff;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #1a1a24;
+    border-bottom: 2px solid #8A2BE2; /* Neon Purple */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #8A2BE2;
+}
+
+.nav-links a {
+    color: #ccc;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: 500;
+}
+
+.login-btn {
+    background-color: #8A2BE2;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Main Layout Grid */
+.container {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    height: calc(100vh - 65px);
+}
+
+.video-section {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.chat-section {
+    flex: 1;
+    background-color: #1a1a24;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #333;
+}
+
+/* Video Player */
+.video-container {
+    position: relative;
+    width: 100%;
+    background-color: #000;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(138, 43, 226, 0.2);
+}
+
+video {
+    width: 100%;
+    display: block;
+}
+
+.live-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #ff0000;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.6; }
+    100% { opacity: 1; }
+}
+
+.stream-info h1 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.stream-info p {
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+/* Schedule Table */
+.schedule-section {
+    background-color: #1a1a24;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.schedule-section h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #8A2BE2;
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.schedule-table th, .schedule-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #333;
+}
+
+.status-live {
+    color: #00ff88; /* Neon Green */
+    font-weight: bold;
+}
+
+/* Live Chat */
+.chat-header {
+    padding: 15px;
+    border-bottom: 1px solid #333;
+    font-weight: bold;
+}
+
+.chat-messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.message strong {
+    color: #8A2BE2;
+}
+
+.chat-input-area {
+    display: flex;
+    padding: 15px;
+    border-top: 1px solid #333;
+    gap: 10px;
+}
+
+#chat-input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #444;
+    background-color: #0f0f13;
+    color: white;
+}
+
+.chat-input-area button {
+    background-color: #8A2BE2;
+    color: white;
+    border: none;
+    padding: 0 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+/* =========================================
+   ADDITIONS FOR SCHEDULES & TOURNAMENTS
+   ========================================= */
+
+.page-container {
+    padding: 40px;
+    min-height: calc(100vh - 65px);
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 15px;
+}
+
+.active-link {
+    color: #8A2BE2 !important;
+    border-bottom: 2px solid #8A2BE2;
+    padding-bottom: 5px;
+}
+
+.filters select {
+    background-color: #1a1a24;
+    color: white;
+    border: 1px solid #444;
+    padding: 8px;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+
+.full-width {
+    width: 100%;
+}
+
+.full-table th {
+    background-color: #222230;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #ccc;
+    border: 1px solid #666;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: #333;
+    color: white;
+}
+
+.btn-primary {
+    background-color: #8A2BE2;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* Tournament Grid */
+.tournament-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.tournament-card {
+    background-color: #1a1a24;
+    border-radius: 8px;
+    border: 1px solid #333;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.tournament-card:hover {
+    transform: translateY(-5px);
+    border-color: #8A2BE2;
+}
+
+.card-image {
+    height: 150px;
+    width: 100%;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+.card-content p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.live-badge-static {
+    background-color: rgba(255, 0, 0, 0.2);
+    color: #ff4444;
+    border: 1px solid #ff0000;
+}
+
+.upcoming-badge {
+    background-color: rgba(138, 43, 226, 0.2);
+    color: #b980ff;
+    border: 1px solid #8A2BE2;
+}

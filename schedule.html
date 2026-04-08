@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedules | Z-Sports</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Z-Sports <span>Live</span></div>
+        <div class="nav-links">
+            <a href="index.html">Live Stream</a>
+            <a href="schedules.html" class="active-link">Schedules</a>
+            <a href="tournaments.html">Tournaments</a>
+            <button class="login-btn">Log In</button>
+        </div>
+    </nav>
+
+    <main class="page-container">
+        <div class="page-header">
+            <h1>Match Schedules</h1>
+            <div class="filters">
+                <select><option>All Games</option><option>Valorant</option><option>League of Legends</option></select>
+                <select><option>Any Date</option><option>Today</option><option>Tomorrow</option></select>
+            </div>
+        </div>
+
+        <div class="schedule-section full-width">
+            <table class="schedule-table full-table">
+                <tr>
+                    <th>Date & Time (MYT)</th>
+                    <th>Tournament</th>
+                    <th>Matchup</th>
+                    <th>Status / Action</th>
+                </tr>
+                <tr>
+                    <td>Today, 14:00</td>
+                    <td>Global Championship</td>
+                    <td>Team Alpha vs. Team Omega</td>
+                    <td><span class="status-live">LIVE NOW</span></td>
+                </tr>
+                <tr>
+                    <td>Today, 18:00</td>
+                    <td>Regional Qualifiers</td>
+                    <td>Neon Knights vs. Cyber Dragons</td>
+                    <td><button class="btn-secondary">Remind Me</button></td>
+                </tr>
+                <tr>
+                    <td>Tomorrow, 12:00</td>
+                    <td>Global Championship</td>
+                    <td>Phantom Hive vs. Strike Force</td>
+                    <td><button class="btn-secondary">Remind Me</button></td>
+                </tr>
+                <tr>
+                    <td>Tomorrow, 16:00</td>
+                    <td>Pro League S4</td>
+                    <td>Titan Esports vs. Apex Predators</td>
+                    <td><button class="btn-secondary">Remind Me</button></td>
+                </tr>
+            </table>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z-Sports | Global E-Sports Streaming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Z-Sports <span>Live</span></div>
+        <div class="nav-links">
+            <a href="schedule.html">Schedules</a>
+            <a href="tournament.html">Tournaments</a>
+            <button class="login-btn">Log In</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="video-section">
+            <div class="video-container">
+                <video id="main-stream" autoplay muted loop playsinline controls poster="https://via.placeholder.com/800x450/1a1a2e/8A2BE2?text=E-Sports+Live+Stream">
+    <source src="FAKER.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+                <div class="live-badge">LIVE</div>
+            </div>
+            
+            <div class="stream-info">
+                <h1>Global Championship Finals - 2026</h1>
+                <p>Watching from: <strong>CloudFront Edge Network</strong> | Viewers: 24,592</p>
+            </div>
+
+            <div class="schedule-section">
+                <h2>Today's Tournament Schedule</h2>
+                <table class="schedule-table">
+                    <tr>
+                        <th>Time</th>
+                        <th>Matchup</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr>
+                        <td>14:00 MYT</td>
+                        <td>Team Alpha vs. Team Omega</td>
+                        <td class="status-live">In Progress</td>
+                    </tr>
+                    <tr>
+                        <td>18:00 MYT</td>
+                        <td>Neon Knights vs. Cyber Dragons</td>
+                        <td>Upcoming</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <section class="chat-section">
+            <div class="chat-header">
+                <h3>Live Chat</h3>
+            </div>
+            <div class="chat-messages" id="chat-box">
+                <div class="message"><strong>System:</strong> Welcome to the Global Finals! Be respectful in chat.</div>
+                <div class="message"><strong>GamerPro99:</strong> Let's goooo Team Alpha!</div>
+                <div class="message"><strong>NoobSlayer:</strong> That last play was insane.</div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Send a message...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
